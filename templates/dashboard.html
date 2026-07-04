@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | Equinox Financial</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+    <link rel="stylesheet" href="/static/css/styles.css">
+</head>
+<body>
+    <nav class="dashboard-nav">
+        <div class="nav-brand">
+            <span class="material-symbols-outlined" style="font-size:28px; color:#2563EB;">account_balance</span>
+            <span class="brand-name">Equinox Financial</span>
+        </div>
+        <div class="nav-actions">
+            <span id="user-name" style="margin-right:16px; color:#64748B;">Welcome</span>
+            <button class="btn-secondary nav-logout" id="logout-btn">Logout</button>
+        </div>
+    </nav>
+    <main class="dashboard-main fade-in">
+        <div class="dashboard-grid">
+            <div class="dash-card">
+                <span class="material-symbols-outlined dash-icon">account_balance_wallet</span>
+                <h3>Total Balance</h3>
+                <p class="dash-value">$0.00</p>
+            </div>
+            <div class="dash-card">
+                <span class="material-symbols-outlined dash-icon">savings</span>
+                <h3>Savings</h3>
+                <p class="dash-value">$0.00</p>
+            </div>
+            <div class="dash-card">
+                <span class="material-symbols-outlined dash-icon">trending_up</span>
+                <h3>Investments</h3>
+                <p class="dash-value">$0.00</p>
+            </div>
+            <div class="dash-card">
+                <span class="material-symbols-outlined dash-icon">credit_card</span>
+                <h3>Cards</h3>
+                <p class="dash-value">0 Active</p>
+            </div>
+        </div>
+    </main>
+    <script>
+        document.getElementById("logout-btn").addEventListener("click", () => {
+            window.location.href = "/";
+        });
+    </script>
+</body>
+</html>

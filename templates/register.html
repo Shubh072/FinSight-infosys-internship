@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register | Equinox Financial</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+    <link rel="stylesheet" href="/static/css/styles.css">
+</head>
+<body>
+    <main class="fade-in">
+        <section class="left-section">
+            <div class="brand-identity">
+                <span class="material-symbols-outlined brand-icon" style="font-variation-settings: 'FILL' 1;">account_balance</span>
+                <span class="brand-name">Equinox Financial</span>
+            </div>
+            <div class="illustration-area">
+                <div class="feature-grid">
+                    <div class="feature-card"><span class="feature-icon">💰</span><span>Savings</span></div>
+                    <div class="feature-card"><span class="feature-icon">📈</span><span>Investments</span></div>
+                    <div class="feature-card"><span class="feature-icon">📊</span><span>Analytics</span></div>
+                    <div class="feature-card"><span class="feature-icon">💳</span><span>Cards</span></div>
+                    <div class="feature-card"><span class="feature-icon">🔒</span><span>Security</span></div>
+                    <div class="feature-card"><span class="feature-icon">💵</span><span>Wallet</span></div>
+                </div>
+            </div>
+            <div class="brand-description">
+                <h1 class="description-title">Join Us Today</h1>
+                <p class="description-text">Create your account and start managing your finances securely.</p>
+            </div>
+        </section>
+        <section class="right-section">
+            <div class="form-card fade-in">
+                <header>
+                    <h2 class="welcome-title">Create Account</h2>
+                    <p class="welcome-subtitle">Fill in the details to get started.</p>
+                </header>
+                <form id="register-form">
+                    <div class="input-row">
+                        <div class="input-group half">
+                            <label class="input-label" for="first-name-input">First Name</label>
+                            <div class="input-wrapper">
+                                <span class="material-symbols-outlined input-icon-left">person</span>
+                                <input class="text-input" id="first-name-input" type="text" placeholder="John" required>
+                            </div>
+                        </div>
+                        <div class="input-group half">
+                            <label class="input-label" for="last-name-input">Last Name</label>
+                            <div class="input-wrapper">
+                                <span class="material-symbols-outlined input-icon-left">person</span>
+                                <input class="text-input" id="last-name-input" type="text" placeholder="Doe" required>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="input-group">
+                        <label class="input-label" for="reg-email-input">Email Address</label>
+                        <div class="input-wrapper">
+                            <span class="material-symbols-outlined input-icon-left">mail</span>
+                            <input class="text-input" id="reg-email-input" type="email" placeholder="name@company.com" required>
+                        </div>
+                        <span class="error-msg" id="reg-email-error"></span>
+                    </div>
+                    <div class="input-group">
+                        <label class="input-label" for="reg-password-input">Password</label>
+                        <div class="input-wrapper">
+                            <span class="material-symbols-outlined input-icon-left">lock</span>
+                            <input class="text-input" id="reg-password-input" type="password" placeholder="Min. 8 characters" required>
+                        </div>
+                        <span class="error-msg" id="reg-password-error"></span>
+                    </div>
+                    <div class="input-group">
+                        <label class="input-label" for="phone-input">Phone (Optional)</label>
+                        <div class="input-wrapper">
+                            <span class="material-symbols-outlined input-icon-left">phone</span>
+                            <input class="text-input" id="phone-input" type="tel" placeholder="+1 234 567 8900">
+                        </div>
+                    </div>
+                    <button class="btn-primary" type="submit">REGISTER</button>
+                    <div class="divider"><span class="divider-text">OR</span></div>
+                    <button class="btn-secondary" type="button" onclick="window.location.href='/'">Back to Login</button>
+                </form>
+            </div>
+            <footer>
+                <p class="footer-text">© 2026 Financial Management System</p>
+            </footer>
+        </section>
+    </main>
+    <script src="/static/js/register.js"></script>
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Equinox Financial</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+    <link rel="stylesheet" href="/static/css/styles.css">
+</head>
+<body>
+    <main class="fade-in">
+        <!-- Left Section (40%) -->
+        <section class="left-section">
+            <div class="brand-identity">
+                <span class="material-symbols-outlined brand-icon" style="font-variation-settings: 'FILL' 1;">account_balance</span>
+                <span class="brand-name">Equinox Financial</span>
+            </div>
+            <div class="illustration-area">
+                <div class="feature-grid">
+                    <div class="feature-card"><span class="feature-icon">💰</span><span>Savings</span></div>
+                    <div class="feature-card"><span class="feature-icon">📈</span><span>Investments</span></div>
+                    <div class="feature-card"><span class="feature-icon">📊</span><span>Analytics</span></div>
+                    <div class="feature-card"><span class="feature-icon">💳</span><span>Cards</span></div>
+                    <div class="feature-card"><span class="feature-icon">🔒</span><span>Security</span></div>
+                    <div class="feature-card"><span class="feature-icon">💵</span><span>Wallet</span></div>
+                </div>
+            </div>
+            <div class="brand-description">
+                <h1 class="description-title">Financial Management System</h1>
+                <p class="description-text">Manage your finances securely and efficiently with a smart financial management platform.</p>
+            </div>
+        </section>
+
+        <!-- Right Section (60%) -->
+        <section class="right-section">
+            <div class="form-card fade-in">
+                <header>
+                    <h2 class="welcome-title">Welcome Back</h2>
+                    <p class="welcome-subtitle">Sign in to continue managing your finances.</p>
+                </header>
+                <form id="login-form">
+                    <div class="input-group">
+                        <label class="input-label" for="email-input">Email Address</label>
+                        <div class="input-wrapper">
+                            <span class="material-symbols-outlined input-icon-left">mail</span>
+                            <input class="text-input" id="email-input" type="email" placeholder="Enter your email" required>
+                        </div>
+                        <span class="error-msg" id="email-error"></span>
+                    </div>
+                    <div class="input-group">
+                        <label class="input-label" for="password-input">Password</label>
+                        <div class="input-wrapper">
+                            <span class="material-symbols-outlined input-icon-left">lock</span>
+                            <input class="text-input" id="password-input" type="password" placeholder="Enter your password" required>
+                            <button class="input-icon-right" id="password-toggle-btn" type="button">SHOW</button>
+                        </div>
+                        <span class="error-msg" id="password-error"></span>
+                    </div>
+                    <div class="form-options">
+                        <label class="remember-me">
+                            <input class="checkbox-input" id="remember-me" type="checkbox">
+                            <span>Remember Me</span>
+                        </label>
+                        <a class="forgot-password" href="/forgot-password">Forgot Password?</a>
+                    </div>
+                    <button class="btn-primary" type="submit">LOGIN</button>
+                    <div class="divider"><span class="divider-text">OR</span></div>
+                    <button class="btn-secondary" type="button" onclick="window.location.href='/register'">Create New Account</button>
+                </form>
+            </div>
+            <footer>
+                <p class="footer-text">© 2026 Financial Management System</p>
+            </footer>
+        </section>
+    </main>
+    <script src="/static/js/login.js"></script>
+</body>
+</html>
